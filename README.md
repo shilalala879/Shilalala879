@@ -106,7 +106,7 @@ Hi! I'm **Nidhi**, a Computer Science student passionate about exploring technol
 
 </div>
 
-
+---
 
 <div align="center">
 
