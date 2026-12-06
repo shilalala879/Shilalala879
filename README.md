@@ -10,18 +10,6 @@
 
 </div>
 
----
-
-### `> Hello, World! I'm Nidhi 👋`
-
-**B.Tech AI/ML Student | Developer | Technology Explorer**
-
-*Curiosity drives me. Technology inspires me. Creation defines me.*
-
-\
-
-
-\</div>
 
 ---
 
