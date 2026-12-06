@@ -1,117 +1,151 @@
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    HEADER BANNER                      -->
-<!-- ═══════════════════════════════════════════════════════ -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:071426,50:164E9B,100:06B6D4&height=230&section=header&text=NIDHI%20KUMARI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=22D3EE&strokeWidth=1&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE&descSize=13&descAlignY=70" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:075985,100:06B6D4&height=200&section=header&text=NIDHI%20KUMARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=STUDENT%20DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20TECH%20EXPLORER&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
+### `> Hello, World! I'm Nidhi 👋`
 
-<br/>
+**B.Tech AI/ML Student | Developer | Technology Explorer**
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Exploring+Technology+%F0%9F%9A%80;Building+Ideas+Into+Reality+%F0%9F%92%A1;Learning+AI+%26+Software+Development+%F0%9F%A4%96;Creating+Projects+That+Matter+%E2%9C%A8" alt="Typing SVG" />
-</a>
+*Curiosity drives me. Technology inspires me. Creation defines me.*
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PROFILE-STUDENT%20DEVELOPER-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-164E63?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-1D4ED8?style=for-the-badge"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-0B1729?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-164E9B?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 </div>
 
 ---
 
-## 👩🏻‍💻 About Me
+## ◈ 01 — THE PERSON BEHIND THE CODE
 
 ```yaml
 name: Nidhi Kumari
-role: Student Developer & Tech Explorer
+role: B.Tech AI/ML Student
+identity: Tech Explorer
 interests:
   - Artificial Intelligence
   - Software Development
   - Web Technologies
-  - Product Development
-currently_learning:
-  - Programming
-  - AI-powered development
-  - Full Stack Development
-mindset: "Learn. Build. Innovate."
+  - Creative Problem Solving
+  - Innovation & Hackathons
+mindset: Always Learning, Always Building
 ```
 
-Hi! I'm **Nidhi**, a Computer Science student passionate about exploring technology and building meaningful digital experiences.
+I'm someone who loves exploring the possibilities of technology and transforming creative ideas into meaningful applications.
 
-- 🎓 Exploring the world of Computer Science & Engineering.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Learning programming and modern web technologies.
-- 🚀 Building practical applications and experimenting with AI-powered tools.
-- 🏆 Participated in Smart India Hackathon (SIH).
-- 💡 Interested in turning innovative ideas into useful products.
-- 🌱 Always learning, experimenting and improving.
+I believe every interesting idea has the potential to become something extraordinary.
 
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-
-### 🌐 Web Development
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
-
-### ⚙️ Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-</p>
+- 🔭 Exploring the world of AI and software development.
+- 🌱 Continuously learning and experimenting with new technologies.
+- 💡 Interested in building solutions to real-world problems.
+- 🚀 Turning concepts into practical projects.
+- 🤝 Open to collaboration, innovation, and new challenges.
 
 ---
 
-## 🎯 What I'm Exploring
+## ◈ 02 — MY TECHNOLOGY UNIVERSE
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🌐 Full Stack Web Development
-- 🎨 UI/UX & Creative Design
-- ☁️ Cloud Technologies
-- 💡 Problem Solving & Product Building
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark" />
+</p>
+
+**Currently Exploring:** Programming · Web Development · Artificial Intelligence · Software Engineering
 
 ---
 
-## 🌐 Let's Connect
+## ◈ 03 — THE PROJECT LAB
+
+*Ideas are interesting. Building them is even better.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎓 UniMate</h3>
+
+**Your College Companion**
+
+A college-focused platform designed to bring campus information, academic resources, events, opportunities, and student support together in one place.
+
+**Mission:** Making college life more connected and organized.
+
+<a href="YOUR_UNIMATE_REPO_LINK">Explore Project ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌧️ RAKSHA</h3>
+
+**Disaster Management & Early Warning**
+
+An intelligent disaster-management solution focused on landslide and flash-flood risk prediction and early-warning support.
+
+**Mission:** Using technology to support disaster preparedness.
+
+<a href="YOUR_RAKSHA_REPO_LINK">Explore Project ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ 04 — CURRENT TRANSMISSION
+
+| Exploration | Status |
+|:---|:---|
+| Programming | Learning & Practising |
+| AI / ML | Exploring |
+| Web Development | Building Projects |
+| Problem Solving | Improving |
+| Hackathons | Exploring Opportunities |
+
+---
+
+## ◈ 05 — MY GITHUB FOOTPRINT
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true"/>
 
-<br/><br/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD"/>
 
-**Have an idea? Let's build something meaningful.**
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" width="75%"/>
 
 </div>
 
 ---
 
+## ◈ 06 — BEYOND THE TERMINAL
+
+```text
+while (curious) {
+    explore();
+    experiment();
+    build();
+    learn();
+    repeat();
+}
+```
+
+I enjoy discovering new concepts, experimenting with ideas, and challenging myself to think beyond conventional solutions.
+
+For me, development is not just about writing code — it's about imagination, persistence, and making things happen.
+
+---
+
+## ◈ 07 — ESTABLISH A CONNECTION
+
 <div align="center">
 
-### ✨ "Stay curious. Keep building. Never stop exploring."
+**Have an idea? Let's build something meaningful.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:071A2B&height=100&section=footer"/>
+[![GitHub](https://img.shields.io/badge/GitHub-071426?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-164E9B?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+### `> Thanks for visiting my digital universe!`
+
+*Stay curious. Think differently. Keep creating.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E9B,100:071426&height=130&section=footer" width="100%"/>
 
 </div>
