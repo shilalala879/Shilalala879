@@ -12,143 +12,121 @@
 
 </div>
 
-## ◈ 01 — THE PERSON BEHIND THE CODE
+## 🌌 A Little About Me
 
-```yaml
-name: Nidhi Kumari
-role: B.Tech AI/ML Student
-identity: Tech Explorer
-interests:
-  - Artificial Intelligence
-  - Software Development
-  - Web Technologies
-  - Creative Problem Solving
-  - Innovation & Hackathons
-mindset: Always Learning, Always Building
-```
+Hey! I'm **Nidhi**, a student and technology enthusiast who loves exploring new ideas and turning them into practical projects.
 
-I'm someone who loves exploring the possibilities of technology and transforming creative ideas into meaningful applications.
+I'm interested in the world of software development, artificial intelligence, and creative problem-solving.
 
-I believe every interesting idea has the potential to become something extraordinary.
+- 🎓 Exploring the world of Computer Science.
+- 💻 Learning and experimenting with programming.
+- 🤖 Interested in AI-powered applications.
+- 🚀 Building projects that address real-world problems.
+- 🏆 Exploring hackathons, innovation, and collaboration.
+- 🌱 Always curious about what's next in technology.
 
-- 🔭 Exploring the world of AI and software development.
-- 🌱 Continuously learning and experimenting with new technologies.
-- 💡 Interested in building solutions to real-world problems.
-- 🚀 Turning concepts into practical projects.
-- 🤝 Open to collaboration, innovation, and new challenges.
+> "Stay curious. Keep creating. Never stop exploring."
 
 ---
 
-## ◈ 02 — MY TECHNOLOGY UNIVERSE
+## 🪐 My Tech Universe
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark" alt="Tech stack" />
-</p>
+### Languages
 
-**Currently Exploring:** Programming · Web Development · Artificial Intelligence · Software Engineering
 
-## ◈ 03 — THE PROJECT LAB
+\
 
-*Ideas are interesting. Building them is even better.*
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### Web Development
 
-\<h3>🎓 UniMate\</h3>
+
+\
+
+
+### Tools & Platforms
+
+
+\
+
+
+---
+
+## 🚀 Missions in Progress
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+### 🎓 UniMate
 
 **Your College Companion**
 
-A college-focused platform designed to bring campus information, academic resources, events, opportunities, and student support together in one place.
+A student-focused platform designed to bring college information, academic resources, events, opportunities, and student support together.
 
-**Mission:** Making college life more connected and organized.
+**Focus:** Student Experience · Web Development
 
-\<a href="YOUR_UNIMATE_REPO_LINK">Explore Project ↗\</a>
+\</td>
+\<td width="50%" valign="top">
 
-\</td> \<td width="50%" valign="top">
+### 🌧️ RAKSHA
 
-\<h3>🌧️ RAKSHA\</h3>
+**Disaster Management System**
 
-**Disaster Management & Early Warning**
+An intelligent disaster-management concept focused on landslide and flash-flood risk prediction and early-warning support.
 
-An intelligent disaster-management solution focused on landslide and flash-flood risk prediction and early-warning support.
-
-**Mission:** Using technology to support disaster preparedness.
-
-\<a href="YOUR_RAKSHA_REPO_LINK">Explore Project ↗\</a>
+**Focus:** AI/ML · Risk Monitoring
 
 \</td> \</tr> \</table>
 
 ---
 
-## ◈ 04 — CURRENT TRANSMISSION
+## 🧭 My Journey
 
-| Exploration     | Status                  |
-| :-------------- | :---------------------- |
-| Programming     | Learning & Practising   |
-| AI / ML         | Exploring               |
-| Web Development | Building Projects       |
-| Problem Solving | Improving               |
-| Hackathons      | Exploring Opportunities |
-
----
-## ◈ 05 — MY GITHUB FOOTPRINT
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="Top languages" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak" />
-
-</div>
-
-### 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME/unimate">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=unimate&theme=tokyonight&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="UniMate" />
-</a>
-<a href="https://github.com/YOUR_USERNAME/Bizora">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Bizora&theme=tokyonight&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="Bizora" />
-</a>
-
-</div>
-
-## ◈ 06 — BEYOND THE TERMINAL
-
-```text
-while (curious) {
-    explore();
-    experiment();
-    build();
-    learn();
-    repeat();
-}
-```
-
-I enjoy discovering new concepts, experimenting with ideas, and challenging myself to think beyond conventional solutions.
-
-For me, development is not just about writing code — it's about imagination, persistence, and making things happen.
+| Area                    | Current Focus                       |
+| ----------------------- | ----------------------------------- |
+| Programming             | Improving problem-solving skills    |
+| Web Development         | Building interactive applications   |
+| Artificial Intelligence | Exploring AI-powered solutions      |
+| Projects                | Turning ideas into working products |
+| Collaboration           | Learning through hackathons         |
 
 ---
 
-## ◈ 07 — ESTABLISH A CONNECTION
+## 📊 My GitHub Universe
 
 \<div align="center">
 
-**Have an idea? Let's build something meaningful.**
+\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&icon_color=C4B5FD&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080E1C\&title_color=67E8F9\&icon_color=C4B5FD\&text_color=CBD5E1)" width="49%"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080E1C\&title_color=67E8F9\&text_color=CBD5E1)" width="49%"/>
+
+\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080E1C&ring=67E8F9&fire=FBBF24&currStreakLabel=C4B5FD](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=080E1C\&ring=67E8F9\&fire=FBBF24\&currStreakLabel=C4B5FD)" width="75%"/>
+
+\</div>
+
+---
+
+## 🌍 Beyond the Code
+
+I believe development is not just about writing code. It's also about:
+
+- 💡 Thinking differently.
+- 🔍 Exploring unfamiliar concepts.
+- 🤝 Sharing ideas and collaborating.
+- 🛠️ Learning by building.
+- 🌱 Growing through every challenge.
+
+---
+
+## 📡 Let's Connect
+
+\<div align="center">
 
 \
 
 
-### `> Thanks for visiting my digital universe!`
+### ✦ Thanks for stopping by! ✦
 
-*Stay curious. Think differently. Keep creating.*
+*Keep exploring. Keep building. The universe is full of possibilities.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E9B,100:071426&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:164E9B,100:071426\&height=130\&section=footer)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080E1C&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:312E81,100:080E1C\&height=120\&section=footer)" width="100%"/>
 
 \</div>
