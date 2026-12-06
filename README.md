@@ -112,6 +112,9 @@ I'm interested in the world of software development, artificial intelligence, an
 | Collaboration           | Learning through hackathons         |
 
 ---
+📊 My GitHub Universe
+
+<div align="center">
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Shilalala879/Shilalala879/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
