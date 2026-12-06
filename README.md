@@ -97,12 +97,29 @@ An intelligent disaster-management solution focused on landslide and flash-flood
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" width="85%" />
+
+<br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="Top languages" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak" width="75%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=071426&color=BAE6FD&line=22D3EE&point=FFFFFF&area=true&area_color=164E9B&hide_border=true&title_color=22D3EE" alt="Contribution graph" width="100%" />
+
+</div>
+
+### 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME/unimate">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=unimate&theme=tokyonight&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="UniMate" />
+</a>
+<a href="https://github.com/YOUR_USERNAME/Bizora">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Bizora&theme=tokyonight&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="Bizora" />
+</a>
 
 </div>
 
