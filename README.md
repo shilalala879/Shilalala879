@@ -112,19 +112,16 @@ I'm interested in the world of software development, artificial intelligence, an
 | Collaboration           | Learning through hackathons         |
 
 ---
+<div align="center">
 
-## 📊 My GitHub Universe
+<img src="https://github-readme-stats.vercel.app/api?username=Shilalala879&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&icon_color=C4B5FD&text_color=CBD5E1&include_all_commits=true&count_private=true" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shilalala879&layout=compact&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&text_color=CBD5E1" width="49%" alt="Top languages" />
 
-\<div align="center">
+<br/>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&icon_color=C4B5FD&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080E1C\&title_color=67E8F9\&icon_color=C4B5FD\&text_color=CBD5E1)" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=Shilalala879&theme=tokyonight&hide_border=true&background=080E1C&ring=67E8F9&fire=FBBF24&currStreakLabel=C4B5FD" width="75%" alt="GitHub streak" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080E1C&title_color=67E8F9&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080E1C\&title_color=67E8F9\&text_color=CBD5E1)" width="49%"/>
-
-\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080E1C&ring=67E8F9&fire=FBBF24&currStreakLabel=C4B5FD](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=080E1C\&ring=67E8F9\&fire=FBBF24\&currStreakLabel=C4B5FD)" width="75%"/>
-
-\</div>
-
+</div>
 ---
 
 ## 🌍 Beyond the Code
