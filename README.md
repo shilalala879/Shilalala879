@@ -95,17 +95,16 @@ An intelligent disaster-management solution focused on landslide and flash-flood
 
 ## ◈ 05 — MY GITHUB FOOTPRINT
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=071426\&title_color=22D3EE\&icon_color=3B82F6\&text_color=BAE6FD\&include_all_commits=true)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD" alt="Top languages" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=071426\&title_color=22D3EE\&text_color=BAE6FD)"/>
+<br>
 
-\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8](https://streak-stats.demolab.com?user=YOUR_USERNAME\&hide_border=true\&background=071426\&ring=22D3EE\&fire=3B82F6\&currStreakLabel=22D3EE\&sideLabels=BAE6FD\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=94A3B8)" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak" width="75%" />
 
-\</div>
-
----
+</div>
 
 ## ◈ 06 — BEYOND THE TERMINAL
 
