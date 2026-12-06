@@ -1,62 +1,148 @@
-Create a stunning, modern, professional GitHub Profile README.md for me.
+&#x20;\<div align="center">
 
-### About Me
-- Name: Nidhi
-- I am a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning (AI & ML).
-- I am passionate about programming, artificial intelligence, machine learning, software development, and solving real-world problems.
-- My programming languages include Python, Java, and other technologies.
-- I enjoy building innovative projects and continuously learning new technologies.
+\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:071426,50:164E9B,100:06B6D4&height=230&section=header&text=NIDHI%20KUMARI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=22D3EE&strokeWidth=1&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE&descSize=13&descAlignY=70](https://capsule-render.vercel.app/api?type=venom\&color=0:071426,50:164E9B,100:06B6D4\&height=230\&section=header\&text=NIDHI%20KUMARI\&fontSize=55\&fontColor=FFFFFF\&animation=fadeIn\&stroke=22D3EE\&strokeWidth=1\&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE\&descSize=13\&descAlignY=70)" width="100%"/>
 
-### My GitHub Activity
-Based on my GitHub profile:
-- I currently have 39 contributions in the last year.
-- Make my GitHub contribution activity and coding consistency a major part of my profile.
-- Include a dynamic GitHub contribution graph.
-- Include a GitHub streak statistics card that automatically displays my current streak, longest streak, and total contributions.
-- Never invent contribution numbers or streak records.
+### `> Hello, World! I'm Nidhi 👋`
 
-### My Projects
-Showcase these repositories in an attractive project section:
+**B.Tech AI/ML Student | Developer | Technology Explorer**
 
-1. Unimate – An all-in-one college companion application that helps students navigate campus life, access academic resources, campus maps, notices, events, clubs, and opportunities.
-2. Bizora – An AI-powered business management platform that helps business owners manage inventory, sales, purchases, customers, expenses, and finances.
-3. Raksha – Include as a featured project, but do not invent its functionality.
-4. Shilalala879 – Include as a repository without inventing its functionality.
+*Curiosity drives me. Technology inspires me. Creation defines me.*
 
-### README Design Requirements
+\
 
-Create a visually impressive GitHub profile with:
 
-1. A beautiful animated welcome header featuring "Hi, I'm Nidhi 👋".
-2. A professional introduction describing me as a B.Tech CSE AI & ML student.
-3. A coding languages and technology section with attractive icons.
-4. A GitHub statistics section showing:
-   - GitHub Stats
-   - Top Languages
-   - Current Streak
-   - Longest Streak
-5. A contribution activity graph.
-6. A featured projects section with attractive cards or badges.
-7. A Currently Learning section focused on AI, ML, Python, Java, and software development.
-8. A Goals section highlighting my journey toward becoming a skilled software engineer and AI/ML developer.
-9. A Connect With Me section with placeholders for LinkedIn, email, and portfolio.
-10. A stylish footer.
+\</div>
 
-### Visual Style
-- Use a modern dark theme.
-- Use purple, blue, and cyan gradients where possible.
-- Use attractive badges, icons, animations, and GitHub-compatible Markdown.
-- Make the layout clean, organized, and professional.
-- Avoid unnecessary text and excessive emojis.
-- Make it responsive and compatible with GitHub README rendering.
+---
 
-### Technical Requirements
-- Generate the complete README.md source code.
-- Use GitHub Readme Stats, GitHub Readme Streak Stats, and GitHub Profile Summary Cards where appropriate.
-- Use dynamic widgets instead of fake statistics.
-- Use my actual GitHub username as a configurable placeholder: YOUR_GITHUB_USERNAME.
-- Do not invent social media links or personal information.
-- Ensure all Markdown and image URLs are valid.
-- Make the final result look like an impressive developer portfolio that attracts recruiters and fellow developers.
+## ◈ 01 — THE PERSON BEHIND THE CODE
 
-Give me the complete ready-to-paste README.md code in one Markdown code block.
+```yaml
+name: Nidhi Kumari
+role: B.Tech AI/ML Student
+identity: Tech Explorer
+interests:
+  - Artificial Intelligence
+  - Software Development
+  - Web Technologies
+  - Creative Problem Solving
+  - Innovation & Hackathons
+mindset: Always Learning, Always Building
+```
+
+I'm someone who loves exploring the possibilities of technology and transforming creative ideas into meaningful applications.
+
+I believe every interesting idea has the potential to become something extraordinary.
+
+- 🔭 Exploring the world of AI and software development.
+- 🌱 Continuously learning and experimenting with new technologies.
+- 💡 Interested in building solutions to real-world problems.
+- 🚀 Turning concepts into practical projects.
+- 🤝 Open to collaboration, innovation, and new challenges.
+
+---
+
+## ◈ 02 — MY TECHNOLOGY UNIVERSE
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode\&theme=dark)" />
+\</p>
+
+**Currently Exploring:** Programming · Web Development · Artificial Intelligence · Software Engineering
+
+---
+
+## ◈ 03 — THE PROJECT LAB
+
+*Ideas are interesting. Building them is even better.*
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🎓 UniMate\</h3>
+
+**Your College Companion**
+
+A college-focused platform designed to bring campus information, academic resources, events, opportunities, and student support together in one place.
+
+**Mission:** Making college life more connected and organized.
+
+\<a href="YOUR_UNIMATE_REPO_LINK">Explore Project ↗\</a>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>🌧️ RAKSHA\</h3>
+
+**Disaster Management & Early Warning**
+
+An intelligent disaster-management solution focused on landslide and flash-flood risk prediction and early-warning support.
+
+**Mission:** Using technology to support disaster preparedness.
+
+\<a href="YOUR_RAKSHA_REPO_LINK">Explore Project ↗\</a>
+
+\</td> \</tr> \</table>
+
+---
+
+## ◈ 04 — CURRENT TRANSMISSION
+
+| Exploration     | Status                  |
+| :-------------- | :---------------------- |
+| Programming     | Learning & Practising   |
+| AI / ML         | Exploring               |
+| Web Development | Building Projects       |
+| Problem Solving | Improving               |
+| Hackathons      | Exploring Opportunities |
+
+---
+
+## ◈ 05 — MY GITHUB FOOTPRINT
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071426&title_color=22D3EE&icon_color=3B82F6&text_color=BAE6FD&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=071426\&title_color=22D3EE\&icon_color=3B82F6\&text_color=BAE6FD\&include_all_commits=true)"/>
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=071426\&title_color=22D3EE\&text_color=BAE6FD)"/>
+
+\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=071426&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8](https://streak-stats.demolab.com?user=YOUR_USERNAME\&hide_border=true\&background=071426\&ring=22D3EE\&fire=3B82F6\&currStreakLabel=22D3EE\&sideLabels=BAE6FD\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=94A3B8)" width="75%"/>
+
+\</div>
+
+---
+
+## ◈ 06 — BEYOND THE TERMINAL
+
+```text
+while (curious) {
+    explore();
+    experiment();
+    build();
+    learn();
+    repeat();
+}
+```
+
+I enjoy discovering new concepts, experimenting with ideas, and challenging myself to think beyond conventional solutions.
+
+For me, development is not just about writing code — it's about imagination, persistence, and making things happen.
+
+---
+
+## ◈ 07 — ESTABLISH A CONNECTION
+
+\<div align="center">
+
+**Have an idea? Let's build something meaningful.**
+
+\
+
+
+### `> Thanks for visiting my digital universe!`
+
+*Stay curious. Think differently. Keep creating.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E9B,100:071426&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:164E9B,100:071426\&height=130\&section=footer)" width="100%"/>
+
+\</div>
