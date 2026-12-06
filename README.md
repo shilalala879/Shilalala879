@@ -1,16 +1,65 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:071426,50:164E9B,100:06B6D4&height=230&section=header&text=NIDHI%20KUMARI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=22D3EE&strokeWidth=1&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE&descSize=13&descAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E9B,100:071426&height=220&section=header&text=Nidhi%20Kumari&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=B.Tech%20AI%2FML%20%7C%20Developer%20%7C%20Tech%20Explorer&descSize=18&descAlignY=60" width="100%"/>
 
-<h2><code>&gt; Hello, World! I'm Nidhi 👋</code></h2>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Nidhi+%F0%9F%91%8B;Learning+AI+%26+Machine+Learning+%F0%9F%A7%A0;Building+projects+that+solve+real+problems+%F0%9F%9A%80;Always+curious.+Always+creating.+%E2%9C%A8" alt="Typing animation"/>
 
-<b>B.Tech AI/ML Student | Developer | Technology Explorer</b>
+<br><br>
 
-<i>Curiosity drives me. Technology inspires me. Creation defines me.</i>
+<img src="https://img.shields.io/badge/B.Tech-AI%2FML-164E9B?style=for-the-badge&logo=academia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-06B6D4?style=for-the-badge&logo=handshake&logoColor=white"/>
+<img src="https://img.shields.io/badge/Profile%20Views-Welcome-071426?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
+---
 
+## 👩‍💻 About Me
+
+- 🎓 B.Tech student specializing in AI/ML
+- 🔭 Currently exploring: **add what you're learning**
+- 🌱 Building: **add your current project**
+- 💡 Interested in: **web development, AI, problem solving**
+- 📫 Reach me at: **your email**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,html,css,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br><br>
+
+<i>Curiosity drives me. Technology inspires me. Creation defines me.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:164E9B,100:06B6D4&height=100&section=footer" width="100%"/>
+
+</div>
 ---
 
 ## ◈ 01 — THE PERSON BEHIND THE CODE
