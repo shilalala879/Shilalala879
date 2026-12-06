@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ &#x20;\<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:071426,50:164E9B,100:06B6D4&height=230&section=header&text=NIDHI%20KUMARI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=22D3EE&strokeWidth=1&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE&descSize=13&descAlignY=70](https://capsule-render.vercel.app/api?type=venom\&color=0:071426,50:164E9B,100:06B6D4\&height=230\&section=header\&text=NIDHI%20KUMARI\&fontSize=55\&fontColor=FFFFFF\&animation=fadeIn\&stroke=22D3EE\&strokeWidth=1\&desc=EXPLORING%20THE%20UNKNOWN%20%7C%20BUILDING%20THE%20FUTURE\&descSize=13\&descAlignY=70)" width="100%"/>
 
