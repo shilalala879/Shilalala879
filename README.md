@@ -115,7 +115,6 @@ I'm interested in the world of software development, artificial intelligence, an
 📊 My GitHub Universe
 
 <div align="center">
-<div align="center">
 
 <img src="https://raw.githubusercontent.com/Shilalala879/Shilalala879/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
 <img src="https://raw.githubusercontent.com/Shilalala879/Shilalala879/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used languages" />
