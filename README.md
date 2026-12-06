@@ -40,7 +40,6 @@ I believe every interesting idea has the potential to become something extraordi
 ---
 
 ## ◈ 02 — MY TECHNOLOGY UNIVERSE
-## ◈ 02 — MY TECHNOLOGY UNIVERSE
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark" alt="Tech stack" />
