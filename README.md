@@ -40,14 +40,13 @@ I believe every interesting idea has the potential to become something extraordi
 ---
 
 ## ◈ 02 — MY TECHNOLOGY UNIVERSE
+## ◈ 02 — MY TECHNOLOGY UNIVERSE
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode\&theme=dark)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,git,github,vscode&theme=dark" alt="Tech stack" />
+</p>
 
 **Currently Exploring:** Programming · Web Development · Artificial Intelligence · Software Engineering
-
----
 
 ## ◈ 03 — THE PROJECT LAB
 
