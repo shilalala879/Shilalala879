@@ -53,30 +53,54 @@ I'm interested in the world of software development, artificial intelligence, an
 
 ## 🚀 Missions in Progress
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🎓 UniMate
+<h3>🎓 UniMate</h3>
+<b>Your College Companion</b>
+<p>An all-in-one campus app that brings academic resources, campus maps, notices, events, clubs and opportunities together for students.</p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Focus-Student%20Experience-06B6D4?style=flat-square" alt="Focus" />
+<br><br>
+<a href="https://github.com/Shilalala879/unimate">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=unimate&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="UniMate repo" />
+</a>
 
-**Your College Companion**
+</td>
+<td width="50%" valign="top">
 
-A student-focused platform designed to bring college information, academic resources, events, opportunities, and student support together.
+<h3>📊 Bizora</h3>
+<b>AI-Powered Business Management</b>
+<p>An all-in-one platform that helps owners manage multiple businesses, inventory, sales, purchases, customers, expenses and finances with intelligent insights.</p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<br><br>
+<a href="https://github.com/Shilalala879/Bizora">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=Bizora&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="Bizora repo" />
+</a>
 
-**Focus:** Student Experience · Web Development
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
 
-\</td>
-\<td width="50%" valign="top">
+<h3>🌧️ RAKSHA</h3>
+<b>Disaster Management System</b>
+<p>An intelligent disaster-management concept focused on landslide and flash-flood risk prediction and early-warning support.</p>
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-7C3AED?style=flat-square" alt="AI/ML" />
+<img src="https://img.shields.io/badge/Risk%20Monitoring-164E9B?style=flat-square" alt="Risk Monitoring" />
+<img src="https://img.shields.io/badge/Status-In%20Progress-06B6D4?style=flat-square" alt="Status" />
+<br><br>
+<a href="https://github.com/Shilalala879/RAKSHA">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=RAKSHA&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="RAKSHA repo" />
+</a>
 
-### 🌧️ RAKSHA
-
-**Disaster Management System**
-
-An intelligent disaster-management concept focused on landslide and flash-flood risk prediction and early-warning support.
-
-**Focus:** AI/ML · Risk Monitoring
-
-\</td> \</tr> \</table>
-
----
+</td>
+</tr>
+</table>
 
 ## 🧭 My Journey
 
