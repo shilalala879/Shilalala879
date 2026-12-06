@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:EC4899&height=140&section=header&text=%3C%20Nidhi%20Kumari%20%2F%3E&fontSize=46&fontColor=FFFFFF&fontAlignY=45&desc=AI%2FML%20Student%20%E2%80%A2%20Developer%20%E2%80%A2%20Builder&descSize=16&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0D1117,50:064E3B,100:10B981&height=200&section=header&text=NIDHI%20KUMARI&fontSize=52&fontColor=34D399&fontAlignY=45&animation=blinking&desc=%24%20AI%2FML%20Student%20%7C%20Developer%20%7C%20Tech%20Explorer&descSize=16&descAlignY=70&descColor=A7F3D0" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=F472B6&center=true&vCenter=true&width=600&height=45&lines=print('Hello%2C+World!');;Turning+curiosity+into+code+%E2%9A%A1;Training+models.+Shipping+ideas.;Let's+build+something+cool+together+%F0%9F%92%9C" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=800&color=34D399&center=true&vCenter=true&width=620&height=40&lines=%3E+initializing+Nidhi.exe...;%3E+loading+curiosity...+100%25;%3E+compiling+ideas+into+reality...;%3E+status%3A+ready+to+build+%F0%9F%9A%80" alt="Typing animation"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-7C3AED?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web%20Dev-EC4899?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Problem%20Solving-A78BFA?style=flat-square&logo=leetcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Open%20Source-F472B6?style=flat-square&logo=opensourceinitiative&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-10B981?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-064E3B?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/MODE-BUILDING-34D399?style=for-the-badge&logo=githubactions&logoColor=black"/>
 
 </div>
 
