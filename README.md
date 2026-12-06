@@ -28,26 +28,25 @@ I'm interested in the world of software development, artificial intelligence, an
 > "Stay curious. Keep creating. Never stop exploring."
 
 ---
-
 ## 🪐 My Tech Universe
 
-### Languages
+<div align="center">
 
+<h3>💻 Languages</h3>
+<img src="https://skillicons.dev/icons?i=c,java,py,js,ts,html,css&theme=dark" alt="Languages" />
 
-\
+<h3>🌐 Web Development</h3>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,supabase&theme=dark" alt="Web development" />
 
+<h3>🧰 Tools & Platforms</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,figma&theme=dark" alt="Tools and platforms" />
 
-### Web Development
+<br>
 
+<img src="https://img.shields.io/badge/Currently%20Exploring-AI%20%2F%20ML-7C3AED?style=for-the-badge" alt="Currently exploring AI/ML" />
+<img src="https://img.shields.io/badge/Also%20Learning-Software%20Engineering-06B6D4?style=for-the-badge" alt="Also learning software engineering" />
 
-\
-
-
-### Tools & Platforms
-
-
-\
-
+</div>
 
 ---
 
