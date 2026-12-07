@@ -122,16 +122,25 @@ I'm interested in the world of software development, artificial intelligence, an
 | Collaboration           | Learning through hackathons         |
 
 ---
-📊 My GitHub Universe
+## 📊 My GitHub Universe
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shilalala879/Shilalala879/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/Shilalala879/Shilalala879/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used languages" />
+<img src="https://streak-stats.demolab.com?user=Shilalala879&theme=tokyonight&hide_border=true&background=080E1C&ring=67E8F9&fire=FBBF24&currStreakLabel=C4B5FD&date_format=j%20M%5B%20Y%5D" width="80%" alt="GitHub streak" />
 
-<br/>
+<br><br>
 
-<img src="https://streak-stats.demolab.com?user=Shilalala879&theme=tokyonight&hide_border=true&background=080E1C&ring=67E8F9&fire=FBBF24&currStreakLabel=C4B5FD" width="75%" alt="GitHub streak" />
+<img src="https://img.shields.io/github/followers/Shilalala879?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=0891B2&labelColor=080E1C" alt="Followers" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FShilalala879&query=%24.public_repos&style=for-the-badge&logo=github&logoColor=white&label=Public%20Repos&color=312E81&labelColor=080E1C" alt="Public repos" />
+<img src="https://img.shields.io/github/commit-activity/m/Shilalala879/Bizora?style=for-the-badge&logo=git&logoColor=white&label=Bizora%20commits&color=7C3AED&labelColor=080E1C" alt="Bizora commits per month" />
+
+<br><br>
+
+<img src="https://img.shields.io/github/languages/top/Shilalala879/unimate?style=flat-square&logo=typescript&logoColor=white&label=UniMate&color=3178C6&labelColor=080E1C" alt="UniMate top language" />
+<img src="https://img.shields.io/github/languages/top/Shilalala879/Bizora?style=flat-square&logo=typescript&logoColor=white&label=Bizora&color=3178C6&labelColor=080E1C" alt="Bizora top language" />
+<img src="https://img.shields.io/github/last-commit/Shilalala879/Bizora?style=flat-square&label=Last%20push&color=164E9B&labelColor=080E1C" alt="Last push" />
+
+</div>
 
 
 ---
