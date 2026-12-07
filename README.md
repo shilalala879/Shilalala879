@@ -49,7 +49,6 @@ I'm interested in the world of software development, artificial intelligence, an
 </div>
 
 ---
-
 ## 🚀 Missions in Progress
 
 <table>
@@ -59,11 +58,15 @@ I'm interested in the world of software development, artificial intelligence, an
 <h3>🎓 UniMate</h3>
 <b>Your College Companion</b>
 <p>An all-in-one campus app that brings academic resources, campus maps, notices, events, clubs and opportunities together for students.</p>
+
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Focus-Student%20Experience-06B6D4?style=flat-square" alt="Focus" />
-<br><br>
+<br>
+<img src="https://img.shields.io/github/last-commit/Shilalala879/unimate?style=flat-square&color=164E9B&labelColor=080E1C" alt="Last commit" />
+<img src="https://img.shields.io/github/stars/Shilalala879/unimate?style=flat-square&color=164E9B&labelColor=080E1C" alt="Stars" />
+
 <a href="https://github.com/Shilalala879/unimate">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=unimate&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="UniMate repo" />
+  <img src="https://img.shields.io/badge/View%20Repository-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="View UniMate" />
 </a>
 
 </td>
@@ -72,13 +75,17 @@ I'm interested in the world of software development, artificial intelligence, an
 <h3>📊 Bizora</h3>
 <b>AI-Powered Business Management</b>
 <p>An all-in-one platform that helps owners manage multiple businesses, inventory, sales, purchases, customers, expenses and finances with intelligent insights.</p>
+
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-<br><br>
+<br>
+<img src="https://img.shields.io/github/last-commit/Shilalala879/Bizora?style=flat-square&color=164E9B&labelColor=080E1C" alt="Last commit" />
+<img src="https://img.shields.io/github/stars/Shilalala879/Bizora?style=flat-square&color=164E9B&labelColor=080E1C" alt="Stars" />
+
 <a href="https://github.com/Shilalala879/Bizora">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=Bizora&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="Bizora repo" />
+  <img src="https://img.shields.io/badge/View%20Repository-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="View Bizora" />
 </a>
 
 </td>
@@ -89,18 +96,21 @@ I'm interested in the world of software development, artificial intelligence, an
 <h3>🌧️ RAKSHA</h3>
 <b>Disaster Management System</b>
 <p>An intelligent disaster-management concept focused on landslide and flash-flood risk prediction and early-warning support.</p>
+
 <img src="https://img.shields.io/badge/AI%20%2F%20ML-7C3AED?style=flat-square" alt="AI/ML" />
 <img src="https://img.shields.io/badge/Risk%20Monitoring-164E9B?style=flat-square" alt="Risk Monitoring" />
 <img src="https://img.shields.io/badge/Status-In%20Progress-06B6D4?style=flat-square" alt="Status" />
-<br><br>
+<br>
+<img src="https://img.shields.io/github/last-commit/Shilalala879/RAKSHA?style=flat-square&color=164E9B&labelColor=080E1C" alt="Last commit" />
+<img src="https://img.shields.io/github/stars/Shilalala879/RAKSHA?style=flat-square&color=164E9B&labelColor=080E1C" alt="Stars" />
+
 <a href="https://github.com/Shilalala879/RAKSHA">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shilalala879&repo=RAKSHA&hide_border=true&bg_color=071426&title_color=22D3EE&text_color=BAE6FD&icon_color=3B82F6" alt="RAKSHA repo" />
+  <img src="https://img.shields.io/badge/View%20Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View RAKSHA" />
 </a>
 
 </td>
 </tr>
 </table>
-
 ## 🧭 My Journey
 
 | Area                    | Current Focus                       |
