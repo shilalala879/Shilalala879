@@ -139,16 +139,26 @@ I believe development is not just about writing code. It's also about:
 ---
 
 ## 📡 Let's Connect
+<div align="center">
 
-\<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=600&height=40&lines=%E2%9C%A6+Thanks+for+stopping+by!+%E2%9C%A6;Keep+exploring.+Keep+building.;The+universe+is+full+of+possibilities." alt="Thanks for stopping by" />
 
-\
+<br>
 
+<a href="https://github.com/Shilalala879">
+  <img src="https://img.shields.io/badge/GitHub-Follow-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-312E81?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
+<a href="mailto:your@email.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-080E1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+</a>
 
-### ✦ Thanks for stopping by! ✦
+<br><br>
 
-*Keep exploring. Keep building. The universe is full of possibilities.*
+<i>Curiosity drives me. Technology inspires me. Creation defines me.</i>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080E1C&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:312E81,100:080E1C\&height=120\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080E1C&height=120&section=footer" width="100%" alt="Footer wave" />
 
-\</div>
+</div>
